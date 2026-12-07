@@ -1,1 +1,1 @@
-# cozybot
+# cozyboot
